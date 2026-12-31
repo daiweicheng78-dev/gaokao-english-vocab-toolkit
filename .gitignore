@@ -1,0 +1,12 @@
+# Local vocabulary data: keep private or third-party datasets out of Git.
+data/*
+!data/README.md
+
+# Textbook-sized source files should not be committed by accident.
+*.pdf
+*.xlsx
+*.xls
+
+__pycache__/
+*.py[cod]
+.DS_Store
